@@ -7,7 +7,7 @@ const sendBtn = document.getElementById('sendBtn');
 
 // Initialize Gemini AI
 const ai = new GoogleGenAI({
-    apiKey: "AIzaSyCCjvtFUSZRKWAd1QjBRslaTl6oVZDAhtA" // Replace with your actual API key
+    apiKey: "" // Replace with your actual API key
 });
 
 // Create chat session
